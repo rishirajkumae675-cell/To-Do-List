@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>My To-Do List</h1>
+    <p class="subtitle">Apne kaam ko aasani se organize karo</p>
+
+    <form id="task-form">
+      <input
+        id="task-input"
+        type="text"
+        placeholder="Naya task likho..."
+        aria-label="Naya task"
+        maxlength="100"
+        required
+      >
+      <button type="submit">Add Task</button>
+    </form>
+
+    <p id="task-count">0 tasks remaining</p>
+    <ul id="task-list"></ul>
+    <p id="empty-message">Abhi koi task nahi hai. Pehla task add karo!</p>
+
+    <button id="clear-completed" class="clear-button" type="button">
+      Completed tasks hatao
+    </button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
